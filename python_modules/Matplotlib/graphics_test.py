@@ -1,7 +1,6 @@
 #matplotlib é uma biblioteca que serve para vizualizações matemáticas
 import matplotlib
 matplotlib.use("QtAgg")
-
 import matplotlib.pyplot as plt
 import numpy as np
 
@@ -15,10 +14,10 @@ plt.show()
 
 #figura 2
 #literalmente em formato de pontos
-xpoints_1 = np.array([1, 8])
+xpoints_2 = np.array([1, 8])
 ypoints_2 = np.array([3, 10])
 
-plt.plot(xpoints_1, ypoints_2, 'o')
+plt.plot(xpoints_2, ypoints_2, 'o')
 plt.show()
 
 #figura 3
