@@ -18,8 +18,13 @@ ypoints_2 = np.array([3, 10, 3])
 #mfc -> cor interior
 #mec -> cor do contorno
 #ms -> tamanho do marcador
-plt.plot(xpoints_2, ypoints_2,  marker = 'o', ms = 15, mec = 'r', mfc = 'g')
+#linewidth -> tamanho da linha
+#linestyle -> autoexplicativo
+plt.plot(xpoints_2, ypoints_2,  marker = 'o', ms = 15, mec = 'r', mfc = 'g', linestyle = 'dotted', linewidth = '10')
 plt.show()
+
+#plt.plot() pode ser usado quantas vezes quiser
+#plt.show se for escrito uma vez sai um grafico se for escrito mais de uma vez sai mais gráficos
 #========================================================================================
 #MARKER REFERENCE
 #'o' 	Circle
@@ -63,3 +68,11 @@ plt.show()
 #'k' 	Black
 #'w' 	White
 #========================================================================================
+#LINE STYLE
+#'dotted' 	':'
+#'dashed' 	'--'
+#'dashdot' 	'-.'
+#'None' 	'' or '
+
+#LINE COLOR
+#ver em color reference
