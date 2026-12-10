@@ -1,6 +1,6 @@
 # Resources 
 
-Essa é uma lista de recursos que eu utilizei enquanto estava estudando Python
+Essa é uma lista de recursos que eu estou utilizando enquanto estou estudando Python
 
 ---
 
