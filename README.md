@@ -69,7 +69,7 @@ Cada pasta representa **um tema**, com exemplos e exercícios em arquivos `.py`.
 - [x] **Módulos nativos:** `math`, `statistics`, `random`, `fractions`, `decimal`
 
 ### Projetos
-- [x] Projeto final de portfólio
+- [ ] Projeto final de portfólio
 
 ---
 
