@@ -45,7 +45,7 @@ print("star mean: ", np.mean(star))
 
 mascara = img > 300 
 
-# np.mean(img) soma todos os pixels e divide pelo tetal
+# np.mean(img) soma todos os pixels e divide pelo total
 # np.median(img) ordena todos os pixels e pega o do meio
 # np.sum(img) conta quantos true existem
 print(np.mean(img))
