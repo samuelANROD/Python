@@ -1,88 +1,110 @@
-# Python: Meu Caderno de Estudos
+# Python — My Programming Studies
 
-Bem-vindo ao meu repositório de estudos de Python.
+Welcome to my Python study repository!
 
-Aqui eu reúno **tudo o que aprendo sobre Python**: da sintaxe básica até ferramentas, bibliotecas e projetos práticos. A ideia é que este repositório cresça junto comigo, funcionando como caderno de anotações, banco de exercícios e portfólio.
+This repository documents my learning journey with Python, covering everything from basic syntax and programming concepts to scientific libraries, mathematical tools, and practical applications.
 
-> **Em construção constante.** Toda vez que eu estudar algo novo, vai aparecer por aqui.
+The goal is to build a solid foundation in Python while keeping track of exercises, experiments, notes, and projects.
 
----
-
-## Objetivo
-
-Construir uma base sólida em Python e documentar a jornada, cobrindo:
-
-- Fundamentos da linguagem
-- Ferramentas do ecossistema
-- Bibliotecas de dados e matemática
-- Projetos práticos
-- Anotações e exercícios
+<p align="center">
+  <img src="resources/python.png" width="180" alt="Python logo">
+</p>
 
 ---
 
-## Estrutura do repositório
+## Objectives
 
-```
+Develop and document my Python knowledge through:
+
+- Programming fundamentals and syntax.
+- Data structures and algorithms.
+- Object-Oriented Programming (OOP).
+- Scientific computing and numerical methods.
+- Data analysis and visualization.
+- Practical projects and experimentation.
+
+---
+
+## Repository Structure
+
+```text
 Python/
-├── list_tuples_sets/     # Listas, tuplas e sets
-│   ├── list_for.py
-│   ├── list_num.py
-│   ├── list_string.py
-│   ├── sets.py
-│   └── tuples.py
-└── ...                   # Novas pastas a cada tema estudado
+├── basic_and_sintax/
+├── control_flow/
+├── dictionaries/
+├── error_handling/
+├── exercise/
+│   ├── conditionals/
+│   ├── dictionaries_EX/
+│   ├── functions/
+│   ├── lists/
+│   ├── sets/
+│   └── tuples/
+├── functions/
+├── list_tuples_sets/
+├── loops/
+├── modules_basic/
+├── OOP/
+├── python_modules/
+│   ├── astropy/
+│   ├── Matplotlib/
+│   ├── mix/
+│   └── Numpy/
+├── resources/
+└── README.md
 ```
 
-Cada pasta representa **um tema**, com exemplos e exercícios em arquivos `.py`.
+Each directory represents a specific subject, containing examples, exercises, and experiments related to that topic.
 
 ---
 
-## Roadmap de estudos
+## Study Roadmap
 
-### Fundamentos
-- [x] Listas
-- [x] Tuplas
-- [x] Sets
-- [x] Condicionais (`if`, `elif`, `else`)
-- [x] Laços (`for`, `while`)
-- [x] Dicionários
-- [x] Funções
-- [x] Compreensões de lista (list comprehension)
-- [X] Tratamento de erros (`try`, `except`)
+### Fundamentals
 
-### Intermediário
-- [x] Módulos e pacotes
-- [x] Programação Orientada a Objetos (POO)
-- [ ] Decorators e geradores
-- [ ] Expressões regulares (regex)
-- [ ] Ambientes virtuais (`venv`)
-- [ ] Testes (`unittest`, `pytest`)
+- [x] Variables and basic syntax
+- [x] Type conversion (casting)
+- [x] Conditional statements (`if`, `elif`, `else`)
+- [x] Loops (`for`, `while`)
+- [x] Lists, tuples, and sets
+- [x] Dictionaries
+- [x] Functions
+- [x] List comprehensions
+- [x] Error handling (`try`, `except`)
+
+### Intermediate Concepts
+
+- [x] Modules and packages
+- [x] Object-Oriented Programming (OOP)
+- [x] Decorators
+- [ ] Generators
+- [ ] Regular expressions (Regex)
+- [ ] Virtual environments (`venv`)
+- [ ] Testing (`unittest`, `pytest`)
 - [ ] Type hints
 
-### Bibliotecas (dados e matemática)
-- [x] **NumPy:** arrays e cálculo numérico
-- [x] **Pandas:** análise e manipulação de dados
-- [x] **Matplotlib:** gráficos e visualização
-- [x] **SciPy:** computação científica, otimização e integração
-- [x] **SymPy:** matemática simbólica (álgebra, derivadas, integrais)
-- [ ] **Statsmodels:** estatística e modelos estatísticos
-- [x] **Módulos nativos:** `math`, `statistics`, `random`, `fractions`, `decimal`
+### Scientific Libraries
 
-### Projetos
-- [ ] Projeto final de portfólio
+- [x] **NumPy:** Numerical computing and array manipulation.
+- [ ] **Pandas:** Data analysis and data manipulation.
+- [x] **Matplotlib:** Data visualization and plotting.
+- [ ] **SciPy:** Scientific computing, optimization, and integration.
+- [ ] **SymPy:** Symbolic mathematics and algebra.
+- [x] **Astropy:** Astronomy and astrophysics tools, including FITS file handling.
+- [x] **Python Standard Library:** `math`, `statistics`, `random`, `fractions`, and `decimal`.
 
 ---
 
-## Como usar este repositório
+## How to Use
 
-Clone o projeto:
+Clone the repository:
 
 ```bash
 git clone https://github.com/samuelANROD/Python.git
 cd Python
 ```
 
-Execute qualquer exemplo:
+Run an example:
 
 ```bash
 python3 list_tuples_sets/sets.py
@@ -90,15 +112,21 @@ python3 list_tuples_sets/sets.py
 
 ---
 
-## Ambiente
+## Development Environment
 
-- **Linguagem:** Python 3
-- **Sistema:** Linux (NixOS)
-- **IDE:** PyCharm
+- **Language:** Python 3
+- **Operating System:** NixOS (Linux)
+- **IDE:** VSCodium
+- **Version Control:** Git
 
 ---
 
-## Autor
+## Author
 
 **Samuel**
+
 GitHub: [@samuelANROD](https://github.com/samuelANROD)
+
+---
+
+*This repository is continuously evolving as I explore new concepts, libraries, and applications of Python.*
